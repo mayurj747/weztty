@@ -2,7 +2,6 @@
 
 A [WezTerm](https://wezterm.org) plugin that makes your tab bar look like [Ghostty's](https://ghostty.org) — rounded pill-shaped active tab, borderless inactive tabs.
 
-> *WezTerm went to therapy. It has Ghostty issues.*
 
 ## Requirements
 
@@ -12,7 +11,7 @@ The default color palette is tuned for [Tokyo Night](https://github.com/folke/to
 ## Installation
 
 ```lua
-local weztty = wezterm.plugin.require("https://github.com/mbency/weztty")
+local weztty = wezterm.plugin.require("https://github.com/mayurj747/weztty")
 weztty.apply_to_config(config)
 ```
 

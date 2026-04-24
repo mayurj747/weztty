@@ -1,7 +1,7 @@
 -- weztty — Ghostty-style rounded pill tab bar for WezTerm
 --
 -- Usage:
---   local weztty = wezterm.plugin.require("https://github.com/mbency/weztty")
+--   local weztty = wezterm.plugin.require("https://github.com/mayurj747/weztty")
 --   weztty.apply_to_config(config)
 --
 -- Optional colour overrides:
